@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0906" />
+  <title>PAVA — Ресторан · Меню</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero__noise"></div>
+    <div class="hero__glow"></div>
+    <div class="hero__content">
+      <p class="hero__tagline">Ресторан</p>
+      <h1 class="hero__logo">PAVA</h1>
+      <p class="hero__address">м. Стрий · вул. Львівська, 146б</p>
+      <div class="hero__divider"></div>
+      <p class="hero__scroll-hint">↓ гортай вниз</p>
+    </div>
+  </header>
+
+  <nav class="cat-nav" id="catNav">
+    <div class="cat-nav__inner">
+      <button class="cat-btn active" data-cat="pizza">🍕 Піца</button>
+      <button class="cat-btn" data-cat="starters">🥗 Закуски</button>
+      <button class="cat-btn" data-cat="salads">🥙 Салати</button>
+      <button class="cat-btn" data-cat="pasta">🍝 Паста</button>
+      <button class="cat-btn" data-cat="soups">🥣 Супи</button>
+      <button class="cat-btn" data-cat="mains">🥩 Фірмові</button>
+      <button class="cat-btn" data-cat="company">🍽 Компанія</button>
+      <button class="cat-btn" data-cat="sides">🍟 Гарніри</button>
+      <button class="cat-btn" data-cat="kids">🐣 Дитяче</button>
+      <button class="cat-btn" data-cat="desserts">🍮 Десерти</button>
+      <button class="cat-btn" data-cat="wines">🍷 Вина</button>
+      <button class="cat-btn" data-cat="spirits">🥃 Алкоголь</button>
+      <button class="cat-btn" data-cat="drinks">☕ Напої</button>
+      <button class="cat-btn" data-cat="cocktails">🍹 Коктейлі</button>
+    </div>
+  </nav>
+
+  <main class="menu" id="menu"></main>
+
+  <footer class="footer">
+    <p class="footer__logo">PAVA</p>
+    <p class="footer__addr">м. Стрий · вул. Львівська, 146б</p>
+    <p class="footer__note">Ціни вказані в гривнях · включно з усіма податками</p>
+  </footer>
+
+  <button class="cart-fab" id="cartFab" aria-label="Кошик">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+    </svg>
+    <span class="cart-fab__count" id="cartCount">0</span>
+  </button>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer__head">
+      <h2>Кошик</h2>
+      <button class="cart-drawer__close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <span>🛒</span>
+        <p>Кошик порожній</p>
+        <small>Додайте страви з меню</small>
+      </div>
+      <ul class="cart-list" id="cartList"></ul>
+    </div>
+    <div class="cart-drawer__foot" id="cartFoot" style="display:none">
+      <div class="cart-total">
+        <span>Разом:</span>
+        <strong id="cartTotal">0 ₴</strong>
+      </div>
+      <button class="cart-order-btn" id="cartOrderBtn">Зробити замовлення</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="main.js"></script>
+</body>
+</html>
